@@ -1,6 +1,4 @@
-# Self-hosted
 There are a few different ways to begin using the bot, depending on your preferences
-
 
 ## Easy Deploy
 Use one of those free hosting providers
