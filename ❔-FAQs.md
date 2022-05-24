@@ -1,0 +1,12 @@
+- Why you made this?
+  - Because I need it
+- The bot do nothing
+  - Make sure to test it with your friend not you
+  - Move the bot role to the highest position
+  - Give the bot admin permission
+- The bot do nothing to spam messages
+  - The Spammer must be an admin or webhook, otherwise will be ignored
+- I want the feature X
+  - Open an [issue.](https://github.com/abdulrahman1s/Gabriel-bot/issues) and describe what the feature X does
+- I need help
+  - Open an [issue.](https://github.com/abdulrahman1s/Gabriel-bot/issues)
